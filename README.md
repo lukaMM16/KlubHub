@@ -182,8 +182,10 @@ http://localhost/KlubHub/
 
 Screenshots of the application interface can be added here to demonstrate the main features of the project.
 
----
+<img width="2847" height="1384" alt="Snimka zaslona 2026-08-31 181454" src="https://github.com/user-attachments/assets/e886b013-8d91-440b-9f2f-b6c9e1f3ef5d" />
+<img width="2840" height="1387" alt="Snimka zaslona 2026-08-31 181333" src="https://github.com/user-attachments/assets/2b8fbfaa-e461-4a04-8623-5b1b2272d969" />
+<img width="2852" height="1370" alt="Snimka zaslona 2026-08-31 181349" src="https://github.com/user-attachments/assets/55f6a659-1f9b-41af-a538-1fcb061a7015" />
+<img width="2866" height="1384" alt="Snimka zaslona 2026-08-31 181416" src="https://github.com/user-attachments/assets/e5bd2543-bbbb-4e91-bceb-ddab7a9110e0" />
+<img width="2824" height="1398" alt="Snimka zaslona 2026-08-31 181429" src="https://github.com/user-attachments/assets/c17b29d7-f148-4c27-a0c4-0652bbcfb2cd" />
+<img width="2875" height="1384" alt="Snimka zaslona 2026-08-31 181440" src="https://github.com/user-attachments/assets/4e2404fa-717a-4fda-b411-1523698edd02" />
 
-## About the Project
-
-KlubHub was developed as a university project to demonstrate practical knowledge of PHP web development, relational databases, authentication, CRUD operations and basic web application security.
