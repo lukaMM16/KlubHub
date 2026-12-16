@@ -154,19 +154,13 @@ C:\xampp\htdocs\KlubHub
 
 ### 3. Database Configuration
 
-Configure the MySQL connection in `db.php` according to your local environment.
+Copy `db.local.example.php` to `db.local.php` and enter your local MySQL settings. Alternatively, set the `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER` and `DB_PASSWORD` environment variables.
 
-Example configuration:
+Use a dedicated database account with access only to the project database. Never commit `db.local.php` or real credentials.
 
-```php
-$host = 'localhost';
-$port = '3306';
-$dbname = 'your_database';
-$username = 'root';
-$password = '';
-```
+The original database schema is not included in this repository. A compatible local database with the tables used by the PHP application is required before it can run. This repository is a source-code portfolio, not a hosted demo.
 
-Do not commit real database credentials to a public repository.
+Create a local `uploads/` directory if you intend to use image uploads.
 
 ### 4. Start the Application
 
@@ -180,7 +174,7 @@ http://localhost/KlubHub/
 
 ## Screenshots
 
-Screenshots of the application interface can be added here to demonstrate the main features of the project.
+The following screenshots demonstrate the application interface.
 
 <img width="2847" height="1384" alt="Snimka zaslona 2026-08-31 181454" src="https://github.com/user-attachments/assets/e886b013-8d91-440b-9f2f-b6c9e1f3ef5d" />
 <img width="2840" height="1387" alt="Snimka zaslona 2026-08-31 181333" src="https://github.com/user-attachments/assets/2b8fbfaa-e461-4a04-8623-5b1b2272d969" />
